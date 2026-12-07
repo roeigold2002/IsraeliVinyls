@@ -43,10 +43,10 @@
     "coverage_percent_genres": 11.5,
     "records_with_year": 8651,
     "coverage_percent_years": 7.3,
-    "records_in_stock": 17281,
-    "records_out_of_stock": 35640,
-    "records_stock_unknown": 64957,
-    "records_with_known_stock": 52921,
+    "records_in_stock": 17302,
+    "records_out_of_stock": 35676,
+    "records_stock_unknown": 64900,
+    "records_with_known_stock": 52978,
     "coverage_percent_stock_known": 44.9
   },
   "pricing_integrity": {
@@ -105,5 +105,5 @@
       "25"
     ]
   },
-  "rebuilt_at": "2026-12-06T10:01:48.275Z"
+  "rebuilt_at": "2026-12-07T10:49:54.959Z"
 }
